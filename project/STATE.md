@@ -8,7 +8,7 @@ Specification checkpoint: `8a167f9bca01c29e00620f14cfb0ee186652139f5153ebb79052c
 
 | Chapter | Status | Exit evidence/code commit | Evidence path | Approval |
 |---|---|---|---|---|
-| 01 | PASS | Checkpoint pending manifest recording | project/evidence/01.md | Approved 2026-12-17 |
+| 01 | PASS | `c60652daaa1deb79b9e9079b22ac0052309ca5952a0742f5e6eda5247e31a181` | project/evidence/01.md | Approved 2026-12-17 |
 | 02 | NOT_STARTED | — | project/evidence/02.md (planned) | Pending |
 | 03 | NOT_STARTED | — | project/evidence/03.md (planned) | Pending |
 | 04 | NOT_STARTED | — | project/evidence/04.md (planned) | Pending |
