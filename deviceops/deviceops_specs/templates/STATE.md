@@ -1,5 +1,5 @@
 # DeviceOps project state
-Spec revision: 1.0
+Spec revision: 1.1
 Current checkout: <obtain with git rev-parse HEAD when sharing>
 Active chapter: 01
 Blocking issues: none recorded (not yet verified)
@@ -22,6 +22,9 @@ Blocking issues: none recorded (not yet verified)
 | 14 | NOT_STARTED | — | project/evidence/14.md | — |
 | 15 | NOT_STARTED | — | project/evidence/15.md | — |
 | 16 | NOT_STARTED | — | project/evidence/16.md | — |
+| 17 | NOT_STARTED | — | project/evidence/17.md | — |
+| 18 | NOT_STARTED | — | project/evidence/18.md | — |
+| 19 | NOT_STARTED | — | project/evidence/19.md | — |
 
 ## Current decisions and contracts
 - ADRs: none yet
