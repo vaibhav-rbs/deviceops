@@ -36,7 +36,7 @@ Specification checkpoint: `8a167f9bca01c29e00620f14cfb0ee186652139f5153ebb79052c
 ## Latest handoff
 - Entry: READY; chapter 01 permits initial repository, no earlier gates. Master and chapter inspected at same revision; specification audit completed.
 - Evidence: [Chapter 01](evidence/01.md); assistant-inspected repository, prior design discussion is not implementation evidence.
-- 01-AC01–03: UNVERIFIED; requirements, capacity and diagrams need durable documentation and review.
+- 01-AC01–03: documentation consolidated in docs/requirements.md, docs/capacity.md and docs/architecture.md; pending remote read-back.
 - 01-AC04: UNVERIFIED pending final unresolved-choice review; four ADRs committed.
 - 01-AC05: PASS; remote tree inspected at `019a490a16b93bc24dd39ca8d9fc0aa4bc3583fc395f21ff9c27cd2235ac97a8`, all required paths present; existing Git history verified.
 - Interview: modular monolith discussion completed; formal checkpoint evidence and remaining questions pending.
