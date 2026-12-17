@@ -14,7 +14,7 @@ How do multiple backend instances coordinate durable commands while AWS IoT Core
 ## Guided implementation sequence
 1. Define benchmark methodology and safe workload; start small, measure baseline, ramp toward 5,000 and record hardware/runtime settings and failures.
 2. Implement multi-backend delivery with durable claims, fencing, observed presence and MQTT routing through AWS IoT Core; test duplicate dispatch and stale claims.
-3. Compare small equivalent Python and Go equivalent MQTT client workloads under matched constraints; measure throughput, p95/p99, CPU and memory, or document resource limits.
+3. Compare small equivalent Python and Go MQTT client workloads under matched constraints; measure throughput, p95/p99, CPU and memory, or document resource limits.
 4. Add independent audit/event consumer without modifying producer business code; test compatible schema change and independent deployment.
 
 ## Mandatory exit acceptance checks

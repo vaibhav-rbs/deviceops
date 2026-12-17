@@ -5,7 +5,7 @@ Spec revision: 1.1. Read [MASTER_SPEC.md](../MASTER_SPEC.md) and this entire cha
 # Chapter-specific specification
 
 ## Entry prerequisites (expected, not assumed completed)
-13: tested, observable and security-reviewed application and AWS IoT Core integration; explicit spending approval before billable deployment.
+13: tested, observable and security-reviewed application and AWS IoT Core integration; explicit spending approval before billable deployment; verify AWS IoT Core integration.
 All numbered earlier chapters must also be verified PASS as specified in the master.
 
 ## First design exercise
@@ -19,7 +19,7 @@ How would you deploy this without exposing databases, overprovisioning or spendi
 
 ## Mandatory exit acceptance checks
 - **14-AC01:** Terraform validate and sanitized plan succeed; network diagram, IAM roles and cost/teardown plan reviewed.
-- **14-AC02:** Approved real AWS deployment passes authenticated API/device/upload/queue/worker smoke test with evidence; RDS not public, bucket private, TLS and least privilege checked.
+- **14-AC02:** Approved real AWS deployment passes authenticated API/device/upload/queue/worker smoke test with evidence including AWS IoT Core integration; RDS not public, bucket private, TLS and least privilege checked.
 - **14-AC03:** Rollback or redeploy recovery demonstrated; logs/metrics accessible.
 - **14-AC04:** Resources inventoried; teardown demonstrated or explicit ongoing budget/owner recorded. If cloud access or approval absent, local/IaC work may be done but chapter stays BLOCKED for mandatory deployment; only formal scope revision can change that.
 

@@ -14,14 +14,14 @@ What happens if a file exists but the workflow update fails, or a dependency bec
 ## Guided implementation sequence
 1. Add bounded retry/backoff/jitter, timeouts and DLQ/redrive policy; classify recoverable errors.
 2. Implement circuit breaker/bulkhead only on a justified dependency and compare behavior with timeout alone.
-3. Implement reconciliation for orphaned files, expired worker leases and stale workflows; use fencing to reject stale worker results; implement reconciliation using safe grace periods and idempotent actions; avoid deleting active uploads.
+3. Implement reconciliation for orphaned files, expired worker leases and stale workflows; use fencing to reject stale worker results using safe grace periods and idempotent actions; avoid deleting active uploads.
 4. Test concurrent state transitions, resource limits and safe cache-aside only if justified; document recovery runbook.
 
 ## Mandatory exit acceptance checks
 - **11-AC01:** Failure lab covers slow dependency, poison message, worker interruption, stale state and orphaned artifact.
 - **11-AC02:** Retries bounded; DLQ inspected/redrive controlled; no retry storm in controlled experiment.
 - **11-AC03:** Reconciliation supports dry-run or safe test namespace, respects in-flight work, and is repeatable.
-- **11-AC04:** Concurrent transitions preserve valid state; caching implemented and tested if justified or explicitly deferred with ADR.
+- **11-AC04:** Concurrent transitions preserve valid state; expired lease recovery and stale worker fencing tested; caching implemented and tested if justified or explicitly deferred with ADR.
 
 ## Interview checkpoint
 Ask these one at a time, require the learner to explain before coaching; ask a follow-up about limitations or failure behavior.

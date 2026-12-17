@@ -15,7 +15,7 @@ How would you reliably accept a diagnostic request when a device is offline for 
 1. Clarify actors, scope, guarantees and expiry/cancellation semantics; distinguish request acceptance from completion.
 2. Estimate steady and burst load, storage and bottlenecks; document workload assumptions and what is not yet measured.
 3. Propose a modular monolith and target service boundaries, ownership and communication; draw context and sequence diagrams.
-4. Initialize a Git repository, project state, ADR and evidence folders; agree on a local application development and direct AWS IoT Core integration from Chapter 04, subject to spending approval.
+4. Initialize a Git repository, project state, ADR and evidence folders; agree on local application development and direct AWS IoT Core integration from Chapter 04, subject to spending approval.
 
 ## Mandatory exit acceptance checks
 - **01-AC01:** Business requirements include device registration, connectivity, diagnostics, offline requests, upload, artifact validation, telemetry, authorized telemetry-triggered workflows, recovery, audit and access control; scope exclusions, synthetic-data policy, one active job per device and rejection of deactivation during active jobs are written.

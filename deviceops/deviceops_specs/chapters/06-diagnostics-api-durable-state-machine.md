@@ -21,7 +21,7 @@ How should a long-running diagnostics operation behave when the device is offlin
 - **06-AC01:** Accepted request is durable before 202; restart recovery and status/history tests pass.
 - **06-AC02:** State transition matrix includes out-of-order/invalid transitions, cancellation and expiry race policy.
 - **06-AC03:** Same idempotency key and payload returns same logical request; different payload conflict; concurrent duplicates tested.
-- **06-AC04:** No cross-module unauthorized writes; concurrent scheduling/deactivation and one-active-job invariants tested; no claim of asynchronous delivery yet.
+- **06-AC04:** No cross-module unauthorized writes; concurrent scheduling/deactivation and one-active-job invariants tested, including rejection of scheduling for inactive devices and deactivation during active jobs; no claim of asynchronous delivery yet.
 
 ## Interview checkpoint
 Ask these one at a time, require the learner to explain before coaching; ask a follow-up about limitations or failure behavior.
