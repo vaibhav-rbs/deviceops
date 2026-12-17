@@ -2,13 +2,13 @@
 
 Spec revision: 1.1
 Active chapter: 01 — Requirements and architecture baseline
-Chapter status: IN_PROGRESS
-Current checkout: obtain with `git rev-parse HEAD`; remote main inspected at 8a167f9bca01c29e00620f14cfb0ee186652139f5153ebb79052cef669defa05 before initialization.
+Chapter status: PASS
+Current checkout: obtain with `git rev-parse HEAD`; local checkout unverified.
 Specification checkpoint: `8a167f9bca01c29e00620f14cfb0ee186652139f5153ebb79052cef669defa05` ([audit](evidence/spec-v1.1-audit.md)).
 
 | Chapter | Status | Exit evidence/code commit | Evidence path | Approval |
 |---|---|---|---|---|
-| 01 | IN_PROGRESS | — | project/evidence/01.md | Pending |
+| 01 | PASS | Checkpoint pending manifest recording | project/evidence/01.md | Approved 2026-12-17 |
 | 02 | NOT_STARTED | — | project/evidence/02.md (planned) | Pending |
 | 03 | NOT_STARTED | — | project/evidence/03.md (planned) | Pending |
 | 04 | NOT_STARTED | — | project/evidence/04.md (planned) | Pending |
@@ -40,4 +40,4 @@ Specification checkpoint: `8a167f9bca01c29e00620f14cfb0ee186652139f5153ebb79052c
 - 01-AC04: PASS; all four ADRs inspected at `e99b78511fa23bc80b0b0960b23799b5bb77799348dd14c13b023423289eb840`; open choices indexed in project/adr/README.md.
 - 01-AC05: PASS; remote tree inspected at `019a490a16b93bc24dd39ca8d9fc0aa4bc3583fc395f21ff9c27cd2235ac97a8`, all required paths present; existing Git history verified.
 - Interview: PASS; all four topics assessed; results in project/evidence/01.md.
-- Next permitted work: obtain explicit chapter exit approval and record final checkpoint. No advancement to 02; learner exit approval pending.
+- Next permitted chapter: 02, only in a new chapter conversation. Learner explicitly approved Chapter 01 completion on 2026-12-17.
