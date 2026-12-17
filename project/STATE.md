@@ -37,7 +37,7 @@ Specification checkpoint: `8a167f9bca01c29e00620f14cfb0ee186652139f5153ebb79052c
 - Entry: READY; chapter 01 permits initial repository, no earlier gates. Master and chapter inspected at same revision; specification audit completed.
 - Evidence: [Chapter 01](evidence/01.md); assistant-inspected repository, prior design discussion is not implementation evidence.
 - 01-AC01–03: PASS for design documentation; remote files inspected at `33abd45308aea5e8048a1e3858c1820830a049e7cac3c473b8c73f16c354ff48`; capacity estimates independently checked arithmetically, diagrams source reviewed (not rendered).
-- 01-AC04: UNVERIFIED pending final unresolved-choice review; four ADRs committed.
+- 01-AC04: PASS; all four ADRs inspected at `e99b78511fa23bc80b0b0960b23799b5bb77799348dd14c13b023423289eb840`; open choices indexed in project/adr/README.md.
 - 01-AC05: PASS; remote tree inspected at `019a490a16b93bc24dd39ca8d9fc0aa4bc3583fc395f21ff9c27cd2235ac97a8`, all required paths present; existing Git history verified.
 - Interview: modular monolith discussion completed; formal checkpoint evidence and remaining questions pending.
-- Next permitted work: finish AC04 unresolved-choice review and interview evidence. No advancement to 02; learner exit approval pending.
+- Next permitted work: complete interview assessment and obtain explicit chapter exit approval. No advancement to 02; learner exit approval pending.
